@@ -1,0 +1,15 @@
+com\arrows\controller\AuthController.class
+com\arrows\controller\JobController.class
+com\arrows\entity\JobEntity.class
+com\arrows\config\WebConfig.class
+com\arrows\entity\User.class
+com\arrows\service\JobService.class
+com\arrows\model\LoginRequest.class
+com\arrows\model\LoginResponse.class
+com\arrows\BackendApplication.class
+com\arrows\controller\HealthController.class
+com\arrows\model\SignupRequest.class
+com\arrows\model\JobRequest.class
+com\arrows\repository\JobRepository.class
+com\arrows\service\UserService.class
+com\arrows\repository\UserRepository.class
